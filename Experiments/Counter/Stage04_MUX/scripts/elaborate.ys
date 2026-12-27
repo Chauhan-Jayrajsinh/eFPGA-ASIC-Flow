@@ -1,0 +1,26 @@
+read_verilog -sv rtl_ctri/fpga_defines.v
+read_verilog -sv cell_lib/*.v
+read_verilog -sv rtl_ctri/sub_module/arch_encoder.v
+read_verilog -sv rtl_ctri/sub_module/inv_buf_passgate.v
+read_verilog -sv rtl_ctri/sub_module/local_encoder.v
+read_verilog -sv rtl_ctri/sub_module/luts.v
+read_verilog -sv rtl_ctri/sub_module/memories.v
+read_verilog -sv rtl_ctri/sub_module/mux_primitives.v
+read_verilog -sv rtl_ctri/sub_module/muxes.v
+read_verilog -sv rtl_ctri/sub_module/shift_register_banks.v
+read_verilog -sv rtl_ctri/sub_module/wires.v
+read_verilog -sv rtl_ctri/lb/*.v
+read_verilog -sv rtl_ctri/routing/*.v
+read_verilog -sv rtl_ctri/fpga_top.v
+
+read_verilog -sv rtl/picorv32.v
+read_verilog -sv rtl_work/bus_mux.v
+read_verilog -sv rtl_work/axi_efpga_wrapper.v
+read_verilog -sv rtl_work/riscv_efpga_soc.sv
+
+hierarchy -check -top riscv_efpga_soc
+
+proc
+check -assert
+
+write_rtlil netlist/elaborated.il
