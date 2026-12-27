@@ -1,0 +1,9 @@
+rtl_ctri/
+logs/
+stage03_frozen/
+verification/obj_*/
+*.vvp
+*.vcd
+*.fst
+core
+core.*
