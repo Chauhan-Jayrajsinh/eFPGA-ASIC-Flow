@@ -47,7 +47,7 @@ Run all remaining commands here. **SC:** No.
 bash scripts/prepare.sh
 ```
 
-Enter the absolute path to `sky130_fd_sc_hd__tt_025C_1v80.lib`. The script verifies the exact Stage 03 RTL/checker, working SoC RTL, firmware and PDK hashes; it records tool versions. If the PDK simulation models are not in the Liberty directory's sibling `verilog/` directory, set `SKY130_VERILOG_DIR` to the directory containing `sky130_fd_sc_hd.v` and `primitives.v` before execution.
+Enter the absolute path to `sky130_fd_sc_hd__tt_025C_1v80.lib`. The script verifies the Stage 03 RTL/checker, normalizes the known equivalent Stage 03 formatting in a separate synthesis-only copy (without modifying the checkpoint), and checks the working SoC RTL, firmware and PDK hashes; it records tool versions. If the PDK simulation models are not in the Liberty directory's sibling `verilog/` directory, set `SKY130_VERILOG_DIR` to the directory containing `sky130_fd_sc_hd.v` and `primitives.v` before execution.
 
 Expected: `PASS: Stage 04 inputs prepared.` **SC:** No.
 

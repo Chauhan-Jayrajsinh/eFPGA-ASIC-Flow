@@ -4,7 +4,7 @@ source "$(dirname -- "${BASH_SOURCE[0]}")/common.sh"
 test ! -e reports/prepared.ok
 test ! -e netlist/riscv_efpga_soc_mapped.v
 sha256sum -c --quiet reference/source_inputs.sha256
-sha256sum -c --quiet reference/stage03_inputs.sha256
+python3 scripts/prepare_fabric.py
 if [[ -z "${SKY130_LIBERTY:-}" ]]; then
   read -r -p "Absolute path to the Sky130A TT 1.80 V 25 C Liberty: " SKY130_LIBERTY
 fi
