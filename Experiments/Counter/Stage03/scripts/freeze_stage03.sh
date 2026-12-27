@@ -9,7 +9,7 @@ grep -Fxq 'PASS: Isolated serial configuration completed.' logs/stage03_integrit
 for message in 'PASS: GPIO direction' 'PASS: Initial reset' 'PASS: Increment and rollover' 'PASS: Mid-run reset' 'OVERALL STATUS: PASS'; do
   grep -Fxq "$message" logs/stage03_ctri_operation_regression.log
 done
-grep -Fxq 'Found 0 SCCs.' logs/stage03_ctri_config_scc.log
+grep -Fxq 'Found and expected 0 SCCs.' logs/stage03_ctri_config_scc.log
 grep -Fxq 'Found and reported 0 problems.' logs/stage03_final_structural.log
 : "${ORFS_IMAGE:?Set ORFS_IMAGE to the recorded Docker image ID}"
 mkdir -p stage03_frozen/verification
