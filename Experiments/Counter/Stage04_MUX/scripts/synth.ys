@@ -1,0 +1,39 @@
+# Load elaborated RTL checkpoint
+read_rtlil netlist/elaborated.il
+
+# Load Sky130A standard-cell definitions
+read_liberty -lib tech/sky130_fd_sc_hd__tt_025C_1v80.lib
+
+hierarchy -check -top riscv_efpga_soc
+
+# Preserve module hierarchy
+setattr -mod -set keep_hierarchy 1
+
+# RTL synthesis without flattening or ABC
+synth -top riscv_efpga_soc -noabc
+
+# Save generic synthesis checkpoint
+write_rtlil netlist/synth_generic.il
+
+# Sequential technology mapping
+dfflibmap -liberty tech/sky130_fd_sc_hd__tt_025C_1v80.lib
+
+# Combinational technology mapping
+abc -liberty tech/sky130_fd_sc_hd__tt_025C_1v80.lib
+
+# Structural validation
+hierarchy -check -top riscv_efpga_soc
+check -assert
+
+# Reject unmapped internal cells
+select -assert-none t:$* t:$paramod* %d
+
+# Reject unintended standard-cell latches
+select -assert-none t:sky130_fd_sc_hd__dl*
+
+# Cell count and area report
+tee -o reports/cell_area.rpt stat -liberty tech/sky130_fd_sc_hd__tt_025C_1v80.lib
+
+# Export mapped design
+write_verilog -noattr -noexpr -nohex netlist/riscv_efpga_soc_mapped.v
+write_rtlil netlist/synth_mapped.il
