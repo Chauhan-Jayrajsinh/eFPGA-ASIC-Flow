@@ -12,4 +12,4 @@ docker run --rm -v "$PWD:/work" -w /work \
     opt
     scc -expect 0
   ' > logs/stage03_ctri_config_scc.log 2>&1 \
-  && grep -Fx 'Found 0 SCCs.' logs/stage03_ctri_config_scc.log
+  && grep -Fx 'Found and expected 0 SCCs.' logs/stage03_ctri_config_scc.log
