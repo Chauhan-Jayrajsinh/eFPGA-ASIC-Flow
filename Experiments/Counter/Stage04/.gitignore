@@ -1,0 +1,13 @@
+/build/
+/logs/
+/netlist/
+/tech/
+/reports/
+/verification/cell_models/
+/verification/cells_vl.v
+/verification/soc_config_only.v
+/verification/tb_soc_gate_integrity.sv
+__pycache__/
+*.vcd
+*.fst
+*.vvp

@@ -1,0 +1,11 @@
+logs/elaborate.log-Creating register for signal `\picorv32_axi_adapter.\ack_wvalid' using process `\picorv32_axi_adapter.$proc$rtl/picorv32.v:2790$1002'.
+logs/elaborate.log-  created $dff cell `$procdff$5117' with positive edge clock.
+logs/elaborate.log-Creating register for signal `\picorv32_axi_adapter.\xfer_done' using process `\picorv32_axi_adapter.$proc$rtl/picorv32.v:2790$1002'.
+logs/elaborate.log-  created $dff cell `$procdff$5118' with positive edge clock.
+logs/elaborate.log-Creating register for signal `\DFFSRQ.\q_reg' using process `\DFFSRQ.$proc$../stage03_frozen/cell_lib/dff.v:233$24'.
+logs/elaborate.log:Warning: Complex async reset for dff `\q_reg'.
+logs/elaborate.log-  created $dffsr cell `$procdff$5131' with positive edge clock and multiple level-sensitive resets.
+logs/elaborate.log-Creating register for signal `\DFFR.\q_reg' using process `\DFFR.$proc$../stage03_frozen/cell_lib/dff.v:91$12'.
+logs/elaborate.log-  created $adff cell `$procdff$5134' with positive edge clock and positive level reset.
+logs/elaborate.log-
+logs/elaborate.log-51.10. Executing PROC_MEMWR pass (convert process memory writes to cells).

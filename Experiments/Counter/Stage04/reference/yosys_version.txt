@@ -1,0 +1,1 @@
+Yosys 0.68+153 (git sha1 e0bf46ebc, release, GNU /usr/lib/ccache/g++-12 12.3.0)
