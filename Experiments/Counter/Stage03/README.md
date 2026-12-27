@@ -101,13 +101,13 @@ Screenshot: Required.
 
 ## Step 6 — Configuration-mode combinational loop analysis
 
-Set `ORFS_IMAGE` in the same Ubuntu session to the exact Docker image ID recorded for the original experiment.
+Start Docker Desktop and enable WSL 2 integration for Ubuntu. Set `ORFS_IMAGE` in the same Ubuntu session to the exact Docker image ID recorded for the original experiment.
 
 ```bash
 bash scripts/check_scc.sh
 ```
 
-Expected: `Found 0 SCCs.`
+Expected: `Found and expected 0 SCCs.`
 
 Pass criterion: Zero SCCs in the constant-isolation optimized model.
 
