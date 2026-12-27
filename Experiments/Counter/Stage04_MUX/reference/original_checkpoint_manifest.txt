@@ -1,0 +1,10 @@
+Yosys 0.68+153 (git sha1 e0bf46ebc, release, GNU /usr/lib/ccache/g++-12 12.3.0)
+Icarus Verilog version 11.0 (stable) ()
+a9be3063d715544c9c0453edacf62ad1aba4bb075e43b525de1cac7880e623d5  netlist/riscv_efpga_soc_mapped.v
+2752469cc48cebe12cd3b9e050738403db7e30a15e48d6bb275804cfcb21b26c  netlist/synth_mapped.il
+80a4e0becb2c62464c629520a3237fa91ccea971d6188882228b2e5f46cd2fd1  constraints/riscv_efpga_soc.sdc
+8e78e14442062dba34d414fca6490b2f6b96038d4510d1438ca44fee31487135  tech/sky130_fd_sc_hd__tt_025C_1v80.lib
+029a4f445ea20a47f68b69357ce640e6d3004be7e31a8c17893244ff1b4cf9e9  scripts/elaborate.ys
+f1d1a3f528d88571656a0e5a3607a38f64f11a6c622fc0a83cebf6aa7a5fed33  scripts/resume_mapping.ys
+2628845d5888fc66d6e4989f5cb4c4eccde044d8ca585cd0fb1be4599bea94b6  scripts/synth.ys
+d8831bca8c31b98ba9ac59633178cbe3a50d16e2667ae3c87130532c458d7a1d  logs/gate_func.log
